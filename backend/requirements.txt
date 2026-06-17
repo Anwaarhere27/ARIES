@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pydantic-settings
+langgraph
+langchain
+langchain-groq
+pytest
+httpx
+websockets
+python-multipart
+pypdf
+python-docx
+faster-whisper
+python-multipart
