@@ -267,7 +267,7 @@ ARIES/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/ARIES.git
+git clone https://github.com/Anwaarhere27/ARIES.git
 cd ARIES
 ```
 
